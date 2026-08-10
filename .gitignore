@@ -1,0 +1,22 @@
+# Arduino IDE
+*.hex
+*.elf
+*.bin
+*.map
+*.eep
+build/
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Arduino IDE 2.x / VS Code Arduino extension
+.vscode/
+sketch.yaml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Éditeurs
+*.swp
+*~
