@@ -96,7 +96,7 @@ esp32-wifi-drawing-pad/
 
 Projet réalisé par **Bamba IoT** — développement web & IoT au Sénégal.
 
-- 🌐 Site : [bamba.codes](https://bamba.codes)
+- 🌐 Site : [bamba.codes](https://bambaiot.com)
 - 💼 LinkedIn : [khadimemthiam](https://www.linkedin.com/in/khadimemthiam/)
 - 📸 Instagram : [@bamba.iot](https://www.instagram.com/bamba.iot)
 - ▶️ YouTube : [@bamba-iot](https://www.youtube.com/@bamba-iot)
